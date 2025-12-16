@@ -1,0 +1,45 @@
+{
+  "name": "frame-master-plugin-auto-type-route",
+  "version": "0.1.0",
+  "peerDependencies": {
+    "frame-master": "^3.1.0",
+    "typescript": "^5"
+  },
+  "module": "./index.ts",
+  "type": "module",
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "engines": {
+    "bun": ">=1.2.0"
+  },
+  "keywords": [
+    "frame-master",
+    "frame-master-plugin",
+    "bun",
+    "bunjs",
+    "typescript",
+    "type-safe",
+    "routing",
+    "file-based-routing",
+    "typed-routes",
+    "route-types",
+    "developer-tools",
+    "plugin-system",
+    "nextjs-style-routing"
+  ],
+  "description": "Type-safe filesystem-based routes for Frame-Master with automatic TypeScript generation.",
+  "license": "MIT",
+  "author": {
+    "name": "Frame-Master Team",
+    "url": "https://frame-master.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shpaw415/frame-master"
+  },
+  "bugs": {
+    "url": "https://github.com/shpaw415/frame-master/issues"
+  },
+  "homepage": "https://frame-master.com"
+}

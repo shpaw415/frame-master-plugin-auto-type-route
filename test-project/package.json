@@ -1,0 +1,20 @@
+{
+  "name": "test-project",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "frame-master": "^3.1.0",
+    "frame-master-plugin-auto-type-route": "link:frame-master-plugin-auto-type-route"
+  },
+  "scripts": {
+    "dev": "NODE_ENV=development bun --hot frame-master dev",
+    "start": "NODE_ENV=production bun frame-master start"
+  }
+}
